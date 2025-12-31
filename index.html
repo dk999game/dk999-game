@@ -1,0 +1,481 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="robots" content="index, follow">
+    <link rel="canonical" href="https://dk999game.org/" />
+    
+    <!-- Meta Tags -->
+    <title>DK999 Game Login & Fun: Slots, Sports, Live Games</title>
+    <meta name="description" content="Your DK999 game login opens 1000+ games. Learn about slots, cards, live casino, and sports betting in this easy guide. Play smart.">
+    
+    <!-- Fonts & Icons -->
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;500;600;700&family=Inter:wght@300;400;500&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+    
+    <style>
+        * {
+            margin: 0;
+            padding: 0;
+            box-sizing: border-box;
+        }
+
+        :root {
+            --primary: #2563eb;
+            --primary-dark: #1d4ed8;
+            --secondary: #7c3aed;
+            --accent: #f59e0b;
+            --dark: #1f2937;
+            --light: #f8fafc;
+            --gray: #6b7280;
+            --success: #10b981;
+            --card-bg: #ffffff;
+            --shadow: 0 10px 25px rgba(0, 0, 0, 0.05);
+            --radius: 12px;
+        }
+
+        body {
+            font-family: 'Inter', sans-serif;
+            line-height: 1.7;
+            color: var(--dark);
+            background: linear-gradient(135deg, #f0f4ff 0%, #fef7ff 100%);
+            min-height: 100vh;
+            padding-bottom: 40px;
+            overflow-x: hidden;
+        }
+
+        .container {
+            max-width: 1200px;
+            margin: 0 auto;
+            padding: 0 20px;
+        }
+
+        /* Header & Logo */
+        header {
+            padding: 30px 0;
+            text-align: center;
+            animation: fadeDown 1s ease-out;
+        }
+
+        .logo {
+            display: inline-block;
+            margin-bottom: 20px;
+            transition: transform 0.3s ease;
+        }
+
+        .logo:hover {
+            transform: scale(1.05);
+        }
+
+        .logo img {
+            height: 70px;
+            width: auto;
+        }
+
+        /* Main Title */
+        .main-title {
+            font-family: 'Poppins', sans-serif;
+            font-size: 2.8rem;
+            font-weight: 700;
+            color: var(--dark);
+            margin-bottom: 15px;
+            line-height: 1.2;
+            text-align: center;
+            animation: fadeIn 1.2s ease-out;
+        }
+
+        .main-title .highlight {
+            color: var(--primary);
+            position: relative;
+            display: inline-block;
+        }
+
+        .main-title .highlight::after {
+            content: '';
+            position: absolute;
+            bottom: 5px;
+            left: 0;
+            width: 100%;
+            height: 8px;
+            background-color: rgba(37, 99, 235, 0.2);
+            z-index: -1;
+            border-radius: 4px;
+        }
+
+        .subtitle {
+            font-size: 1.2rem;
+            color: var(--gray);
+            text-align: center;
+            max-width: 700px;
+            margin: 0 auto 40px;
+            animation: fadeIn 1.5s ease-out;
+        }
+
+        /* Login Button */
+        .login-container {
+            text-align: center;
+            margin: 30px 0 40px;
+            animation: bounceIn 1.8s ease-out;
+        }
+
+        .login-btn {
+            display: inline-flex;
+            align-items: center;
+            gap: 12px;
+            background: linear-gradient(135deg, var(--primary) 0%, var(--secondary) 100%);
+            color: white;
+            padding: 16px 32px;
+            font-size: 1.1rem;
+            font-weight: 600;
+            border-radius: var(--radius);
+            text-decoration: none;
+            box-shadow: var(--shadow);
+            transition: all 0.3s ease;
+            transform: translateY(0);
+        }
+
+        .login-btn:hover {
+            transform: translateY(-5px);
+            box-shadow: 0 15px 30px rgba(37, 99, 235, 0.25);
+            background: linear-gradient(135deg, var(--primary-dark) 0%, #6d28d9 100%);
+        }
+
+        .login-btn i {
+            font-size: 1.3rem;
+        }
+
+        /* Content Sections */
+        .content-section {
+            background-color: var(--card-bg);
+            border-radius: var(--radius);
+            padding: 35px;
+            margin-bottom: 30px;
+            box-shadow: var(--shadow);
+            opacity: 0;
+            transform: translateY(30px);
+            animation: fadeUp 0.8s ease-out forwards;
+        }
+
+        .content-section:nth-child(1) { animation-delay: 0.2s; }
+        .content-section:nth-child(2) { animation-delay: 0.4s; }
+        .content-section:nth-child(3) { animation-delay: 0.6s; }
+        .content-section:nth-child(4) { animation-delay: 0.8s; }
+        .content-section:nth-child(5) { animation-delay: 1.0s; }
+        .content-section:nth-child(6) { animation-delay: 1.2s; }
+
+        .section-title {
+            font-family: 'Poppins', sans-serif;
+            font-size: 1.8rem;
+            font-weight: 600;
+            color: var(--primary);
+            margin-bottom: 20px;
+            display: flex;
+            align-items: center;
+            gap: 12px;
+        }
+
+        .section-title i {
+            background-color: rgba(37, 99, 235, 0.1);
+            width: 50px;
+            height: 50px;
+            border-radius: 50%;
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            color: var(--primary);
+        }
+
+        p {
+            font-size: 1.1rem;
+            margin-bottom: 18px;
+            color: #374151;
+        }
+
+        .keyword {
+            background-color: #e0e7ff;
+            color: var(--primary);
+            padding: 2px 8px;
+            border-radius: 4px;
+            font-weight: 500;
+        }
+
+        .keyword-link {
+            color: var(--primary);
+            text-decoration: none;
+            font-weight: 600;
+            transition: all 0.2s;
+        }
+
+        .keyword-link:hover {
+            text-decoration: underline;
+        }
+
+        /* Stats Box */
+        .stats-box {
+            background: linear-gradient(135deg, #dbeafe 0%, #ede9fe 100%);
+            border-left: 5px solid var(--primary);
+            padding: 20px;
+            border-radius: 0 var(--radius) var(--radius) 0;
+            margin: 25px 0;
+            animation: pulse 2s infinite;
+        }
+
+        .stats-title {
+            font-weight: 600;
+            color: var(--dark);
+            margin-bottom: 8px;
+            display: flex;
+            align-items: center;
+            gap: 10px;
+        }
+
+        .stats-title i {
+            color: var(--success);
+        }
+
+        /* Game Categories Grid */
+        .categories-grid {
+            display: grid;
+            grid-template-columns: repeat(auto-fill, minmax(250px, 1fr));
+            gap: 25px;
+            margin-top: 25px;
+        }
+
+        .category-card {
+            background: white;
+            border-radius: var(--radius);
+            padding: 25px;
+            box-shadow: 0 5px 15px rgba(0, 0, 0, 0.05);
+            transition: all 0.3s ease;
+            border-top: 4px solid var(--primary);
+        }
+
+        .category-card:hover {
+            transform: translateY(-10px);
+            box-shadow: 0 15px 30px rgba(0, 0, 0, 0.1);
+        }
+
+        .category-card:nth-child(2) { border-top-color: var(--secondary); }
+        .category-card:nth-child(3) { border-top-color: var(--accent); }
+        .category-card:nth-child(4) { border-top-color: var(--success); }
+
+        .category-icon {
+            font-size: 2.5rem;
+            color: var(--primary);
+            margin-bottom: 15px;
+        }
+
+        .category-card:nth-child(2) .category-icon { color: var(--secondary); }
+        .category-card:nth-child(3) .category-icon { color: var(--accent); }
+        .category-card:nth-child(4) .category-icon { color: var(--success); }
+
+        .category-title {
+            font-family: 'Poppins', sans-serif;
+            font-weight: 600;
+            font-size: 1.3rem;
+            margin-bottom: 10px;
+        }
+
+        /* Footer */
+        footer {
+            text-align: center;
+            margin-top: 50px;
+            padding-top: 30px;
+            border-top: 1px solid #e5e7eb;
+            color: var(--gray);
+            font-size: 0.9rem;
+        }
+
+        .play-smart {
+            background-color: #fffbeb;
+            border: 1px solid #fde68a;
+            padding: 15px;
+            border-radius: var(--radius);
+            max-width: 600px;
+            margin: 30px auto;
+            text-align: center;
+        }
+
+        /* Animations */
+        @keyframes fadeDown {
+            from { opacity: 0; transform: translateY(-30px); }
+            to { opacity: 1; transform: translateY(0); }
+        }
+
+        @keyframes fadeIn {
+            from { opacity: 0; }
+            to { opacity: 1; }
+        }
+
+        @keyframes fadeUp {
+            from { opacity: 0; transform: translateY(30px); }
+            to { opacity: 1; transform: translateY(0); }
+        }
+
+        @keyframes bounceIn {
+            0% { opacity: 0; transform: scale(0.8); }
+            70% { transform: scale(1.05); }
+            100% { opacity: 1; transform: scale(1); }
+        }
+
+        @keyframes pulse {
+            0% { box-shadow: 0 0 0 0 rgba(37, 99, 235, 0.2); }
+            70% { box-shadow: 0 0 0 10px rgba(37, 99, 235, 0); }
+            100% { box-shadow: 0 0 0 0 rgba(37, 99, 235, 0); }
+        }
+
+        /* Responsive Design */
+        @media (max-width: 768px) {
+            .main-title {
+                font-size: 2.2rem;
+            }
+            
+            .content-section {
+                padding: 25px;
+            }
+            
+            .categories-grid {
+                grid-template-columns: 1fr;
+            }
+            
+            .login-btn {
+                padding: 14px 28px;
+                font-size: 1rem;
+            }
+        }
+    </style>
+</head>
+<body>
+    <div class="container">
+        <header>
+            <a href="#" class="logo">
+                <img src="https://dk999game.org/wp-content/uploads/2025/11/dk999game.org_.webp" alt="DK999 Game Logo">
+            </a>
+            <h1 class="main-title"><span class="highlight">DK999 Game Login</span> & Fun: Slots, Sports, Live Games</h1>
+            <p class="subtitle">Your <span class="keyword">DK999 game login</span> opens 1000+ games. Learn about slots, cards, live casino, and sports betting in this easy guide.</p>
+        </header>
+
+        <main>
+            <section class="content-section">
+                <h2 class="section-title"><i class="fas fa-door-open"></i> Welcome to DK999 Games</h2>
+                <p>Your <a href="https://dk999game.org/" class="keyword-link">DK999 game login</a> is more than just a key to enter. It is your ticket to a world full of fun games. This world has bright slots, smart card games, real live dealers, and exciting sports games. This guide will explain all the game categories you find after your <span class="keyword">DK999 game login</span>. We will make it simple for you to understand what each type offers.</p>
+                <p>Whether you are new or have played before, knowing your options helps you have more fun.</p>
+            </section>
+
+            <section class="content-section">
+                <h2 class="section-title"><i class="fas fa-slot-machine"></i> The Thrilling World of Online Slots</h2>
+                <p>After your <span class="keyword">DK999 game login</span>, slots are often the first games you see. They are colorful, easy to play, and full of surprises. You do not need special skills. You just spin the reels and hope for matching symbols.</p>
+                <p>Slots come in many themes. You can find adventures in ancient Egypt, journeys through space, or stories from your favorite movies. The sound and graphics make it feel like a mini-movie game. Many slots also have "bonus rounds." These are special games inside the slot where you can win extra prizes.</p>
+                
+                <div class="stats-box">
+                    <div class="stats-title"><i class="fas fa-chart-line"></i> Did You Know?</div>
+                    <p>A report from 2023 showed that slots make up about 70<a href="https://docs.google.com/spreadsheets/d/1C86cXFZltcSJyozcW9jDVk0Iby0yOrYSAF5Fz0cD5w0/edit?usp=sharing">%</a> of the games played at many online casinos. This is because they are simple and offer the chance for big wins from a small spin.</p>
+                </div>
+            </section>
+
+            <section class="content-section">
+                <h2 class="section-title"><i class="fas fa-cards"></i> Classic Card and Table Games</h2>
+                <p>If you like games that need more thought, move to the card and table games. Your <span class="keyword">DK999 game login</span> gives you access to these classic favorites.</p>
+                
+                <div class="categories-grid">
+                    <div class="category-card">
+                        <div class="category-icon"><i class="fas fa-club"></i></div>
+                        <h3 class="category-title">Blackjack</h3>
+                        <p>Get cards that add up to 21, or closer to 21 than the dealer. It is a game of quick choices.</p>
+                    </div>
+                    <div class="category-card">
+                        <div class="category-icon"><i class="fas fa-dharmachakra"></i></div>
+                        <h3 class="category-title">Roulette</h3>
+                        <p>Watch a small ball spin around a wheel. Bet on where it will stop<a href="https://docs.google.com/spreadsheets/d/1xUhz-6zOJs7Y5SX7JYjKs3LV-YhtBqiLYIUeVF9cME0/edit?usp=sharing"> -</a> red, black, or your lucky number.</p>
+                    </div>
+                    <div class="category-card">
+                        <div class="category-icon"><i class="fas fa-chess-queen"></i></div>
+                        <h3 class="category-title">Baccarat</h3>
+                        <p>A fast game where you bet on who will have a better hand: the "Player" or the "Banker."</p>
+                    </div>
+                    <div class="category-card">
+                        <div class="category-icon"><i class="fas fa-user-tie"></i></div>
+                        <h3 class="category-title">Poker</h3>
+                        <p>About your cards, your strategy, and guessing what others have. Texas Hold'em is very popular.</p>
+                    </div>
+                </div>
+            </section>
+
+            <section class="content-section">
+                <h2 class="section-title"><i class="fas fa-video"></i> The Real Action with Live Dealer Games</h2>
+                <p>Do you want the real casino feeling from home? Live dealer games are the answer. After your <span class="keyword">DK999 game login</span>, you can join these games.</p>
+                <p>Here, a real human dealer runs the game from a studio. The video is streamed live to your screen. You can see the dealer shuffle cards or spin the roulette wheel. You can even chat with them sometimes. It feels very real and social.</p>
+                <p>You can play live blackjack, live roulette, and live baccarat. It is perfect if you miss the sound and feel of a real casino table. The action is live, so every result is happening right then and there.</p>
+            </section>
+
+            <section class="content-section">
+                <h2 class="section-title"><i class="fas fa-futbol"></i> Sports Betting: For the Sports Fan</h2>
+                <p>Your <span class="keyword">DK999 game login</span> might also lead you to a sportsbook. This is for people who love sports. You can place a bet on the outcome of games and matches.</p>
+                <p>You can bet on football, basketball, tennis, and many more sports. It is not just about who wins. You can bet on smaller events, like how many goals will be scored. This makes watching the game even more exciting. Every pass, shot, or point becomes more important.</p>
+            </section>
+
+            <section class="content-section">
+                <h2 class="section-title"><i class="fas fa-gamepad"></i> Choosing Your Game and Playing Smart</h2>
+                <p>With so many choices, where do you start? Think about what you want.</p>
+                
+                <div class="play-smart">
+                    <p><i class="fas fa-lightbulb"></i> <strong>Always remember to play for fun.</strong> Set a budget for how much you want to spend before you start. Never chase losses. The goal is to enjoy your time.</p>
+                </div>
+                
+                <p>Your <span class="keyword">DK999 game login</span> is the start of your entertainment. From the bright lights of slots to the smart play of cards, from the live casino buzz to the sports field excitement, there is something for every mood. Explore the different categories, try games in free mode first if you can, and find what you enjoy the most.</p>
+                
+                <div class="login-container" style="margin: 30px 0 10px;">
+                    <a href="https://dk999-login-registration.netlify.app/" class="login-btn">
+                        <i class="fas fa-play-circle"></i>
+                        <span>Start Playing Now with DK999 Login</span>
+                    </a>
+                </div>
+                
+                <p>The world of online games is vast and fun. Enjoy your journey, play responsibly, and make the most of your playtime.</p>
+            </section>
+        </main>
+
+        <footer>
+            <p>© 2026 DK999 Game | All Right Reserved</p>
+        </footer>
+    </div>
+
+    <script>
+        // Add some interactive animations
+        document.addEventListener('DOMContentLoaded', function() {
+            // Add hover effect to category cards
+            const cards = document.querySelectorAll('.category-card');
+            cards.forEach(card => {
+                card.addEventListener('mouseenter', function() {
+                    this.style.transform = 'translateY(-10px)';
+                });
+                card.addEventListener('mouseleave', function() {
+                    this.style.transform = 'translateY(0)';
+                });
+            });
+
+            // Animate stats box on scroll
+            const observerOptions = {
+                threshold: 0.2,
+                rootMargin: '0px 0px -50px 0px'
+            };
+
+            const observer = new IntersectionObserver((entries) => {
+                entries.forEach(entry => {
+                    if (entry.isIntersecting) {
+                        entry.target.classList.add('animated');
+                    }
+                });
+            }, observerOptions);
+
+            // Observe all content sections
+            document.querySelectorAll('.content-section').forEach(section => {
+                observer.observe(section);
+            });
+        });
+    </script>
+</body>
+</html>
